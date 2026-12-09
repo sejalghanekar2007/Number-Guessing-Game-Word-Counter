@@ -1,0 +1,3 @@
+Python is a popular programming language.
+Python is easy to learn.
+Programming is interesting and useful.
